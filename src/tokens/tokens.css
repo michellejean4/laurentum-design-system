@@ -1,0 +1,115 @@
+/* =====================================================================
+   Laurentum — Design Tokens
+   Extracted from the "Laurentum — DS" Figma file (Foundations).
+   These CSS custom properties are the single source of truth for the
+   look of every component. Change a value here and it updates everywhere.
+   ===================================================================== */
+
+:root {
+  /* ---- Primitive · Green ramp (brand) ---- */
+  --lr-green-50:  #edf3f0;
+  --lr-green-100: #d4e3dd;
+  --lr-green-200: #a9c7bc;
+  --lr-green-300: #7daa9a;
+  --lr-green-400: #3f8b72;
+  --lr-green-500: #2e7d52;
+  --lr-green-600: #1c6b52;
+  --lr-green-700: #0f4d3a;
+  --lr-green-800: #0b3f30;  /* deep forest — the brand anchor */
+
+  /* ---- Primitive · Orange ramp (action) ---- */
+  --lr-orange-50:  #fdebe5;
+  --lr-orange-100: #facebe;
+  --lr-orange-200: #f4a88e;
+  --lr-orange-300: #ef8260;
+  --lr-orange-400: #ed6b40;
+  --lr-orange-500: #ed572b;  /* primary action */
+  --lr-orange-600: #c8461f;  /* hover */
+  --lr-orange-700: #9c3517;  /* pressed */
+  --lr-orange-800: #6b2410;
+
+  /* ---- Primitive · Neutral ramp ---- */
+  --lr-neutral-0:   #ffffff;
+  --lr-neutral-50:  #f8f9f7;
+  --lr-neutral-100: #f0eee8;
+  --lr-neutral-200: #e3e6e0;
+  --lr-neutral-300: #cdd1cb;
+  --lr-neutral-400: #9aa09a;
+  --lr-neutral-500: #6c757d;
+  --lr-neutral-600: #4f5052;
+  --lr-neutral-900: #212529;
+
+  /* ---- Semantic · Surface ---- */
+  --lr-surface-canvas: #f8f9f7;  /* default app background */
+  --lr-surface-raised: #ffffff;  /* cards, sheets, modals */
+  --lr-surface-sunken: #f0eee8;  /* inset wells, table headers */
+  --lr-surface-brand:  #0b3f30;  /* hero blocks, footers, nav */
+
+  /* ---- Semantic · Text ---- */
+  --lr-text-primary:   #212529;  /* headings + body */
+  --lr-text-secondary: #6c757d;  /* supporting copy, captions */
+  --lr-text-disabled:  #9aa09a;  /* inactive labels */
+  --lr-text-on-brand:  #ffffff;  /* text on brand surfaces */
+  --lr-text-link:      #ed572b;  /* inline links */
+
+  /* ---- Semantic · Border ---- */
+  --lr-border-default: #e3e6e0;  /* card, input, divider outlines */
+  --lr-border-strong:  #9aa09a;  /* outlines needing more weight */
+  --lr-border-focus:   #ed572b;  /* 2px keyboard focus ring */
+
+  /* ---- Semantic · Action ---- */
+  --lr-action-primary:       #ed572b;
+  --lr-action-primary-hover: #c8461f;
+  --lr-action-secondary:     #0b3f30;
+  --lr-action-disabled:      #e3e6e0;
+
+  /* ---- Semantic · Feedback ---- */
+  --lr-feedback-success: #2e7d52;
+  --lr-feedback-warning: #e0a12a;
+  --lr-feedback-error:   #dc3545;
+  --lr-feedback-info:    #2c7da3;
+
+  /* ---- Typography · Families ---- */
+  --lr-font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --lr-font-ui:      'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* ---- Typography · Weights ---- */
+  --lr-weight-regular:  400;
+  --lr-weight-medium:   500;
+  --lr-weight-semibold: 600;
+  --lr-weight-bold:     700;
+
+  /* ---- Typography · Type scale (size / line) ---- */
+  --lr-heading-1-size: 60px;  --lr-heading-1-line: 72px;  --lr-heading-1-tracking: 0.75px;
+  --lr-heading-2-size: 46px;  --lr-heading-2-line: 56px;
+  --lr-heading-3-size: 34px;  --lr-heading-3-line: 44px;
+  --lr-subtitle-1-size: 24px; --lr-subtitle-1-line: 32px;
+  --lr-subtitle-2-size: 18px; --lr-subtitle-2-line: 28px; --lr-subtitle-2-tracking: 1.2px;
+  --lr-body-lg-size: 16px;    --lr-body-lg-line: 24px;
+  --lr-body-md-size: 14px;    --lr-body-md-line: 20px;
+  --lr-caption-size: 12px;    --lr-caption-line: 16px;
+
+  /* ---- Spacing · 4pt base ---- */
+  --lr-space-1: 4px;
+  --lr-space-2: 8px;
+  --lr-space-3: 12px;
+  --lr-space-4: 16px;
+  --lr-space-6: 24px;
+  --lr-space-8: 32px;
+  --lr-space-12: 48px;
+  --lr-space-16: 64px;
+
+  /* ---- Radius ---- */
+  --lr-radius-xs: 4px;
+  --lr-radius-sm: 8px;
+  --lr-radius-md: 10px;
+  --lr-radius-lg: 12px;   /* buttons + inputs */
+  --lr-radius-xl: 16px;
+  --lr-radius-pill: 999px;
+
+  /* ---- Elevation (light UI: soft green-tinted shadows) ---- */
+  --lr-shadow-1: 0 1px 2px rgba(11, 63, 48, 0.06);
+  --lr-shadow-2: 0 8px 24px rgba(11, 63, 48, 0.10);
+  --lr-shadow-3: 0 24px 64px rgba(11, 63, 48, 0.14);
+  --lr-shadow-focus: 0 0 0 3px rgba(237, 87, 43, 0.30); /* keyboard focus ring */
+}

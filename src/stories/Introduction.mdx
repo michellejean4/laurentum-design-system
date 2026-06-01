@@ -1,0 +1,51 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+<div style={{ fontFamily: "'Poppins', system-ui, sans-serif" }}>
+
+<p style={{ fontSize: 12, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#ed572b', margin: 0 }}>
+  Laurentum
+</p>
+
+# Design System
+
+A React + TypeScript component library built directly from the **Laurentum — DS** design tokens in Figma. Every component renders against the same colour, type, spacing, radius, and elevation values defined by the design team — so design and code mean the same thing.
+
+---
+
+## What's inside
+
+**Foundations** — the raw design tokens, visualized:
+
+- **Colour** — the green (brand) and orange (action) ramps, a neutral scale, plus semantic action & feedback tokens
+- **Typography** — a display serif for headings paired with Poppins for UI
+- **Spacing** — a 4-pt base scale
+- **Radius** — corner rounding from `xs` to `pill`
+- **Elevation** — soft shadow levels and the focus ring
+
+**Components** — token-driven and specified for accessibility first:
+
+| Component | Use |
+|---|---|
+| Button | Primary, secondary, and tertiary actions across three sizes |
+| Text Field | Labelled data entry with helper text, validation, and error messaging |
+
+---
+
+## Using a component in code
+
+```tsx
+import { Button, TextField } from '../components';
+
+<form>
+  <TextField label="Work email" placeholder="you@company.com" required
+             helperText="We'll send campaign updates here." />
+  <Button>Get started</Button>
+</form>
+```
+
+The look comes entirely from CSS variables in `src/tokens/tokens.css`. Change a
+token there and every component updates at once.
+
+</div>

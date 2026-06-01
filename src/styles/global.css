@@ -1,0 +1,39 @@
+/* Laurentum global base styles — applied inside Storybook's preview canvas */
+
+/* Font faces (bundled locally via @fontsource, no network needed) */
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
+@import '@fontsource/fraunces/600.css';
+@import '@fontsource/fraunces/700.css';
+
+@import '../tokens/tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.lr-root {
+  background: var(--lr-surface-canvas);
+  color: var(--lr-text-primary);
+  font-family: var(--lr-font-ui);
+  font-size: var(--lr-body-md-size);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Helper utility classes for documentation typography */
+.lr-eyebrow {
+  font-size: var(--lr-caption-size);
+  font-weight: var(--lr-weight-bold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lr-action-primary);
+}
+.lr-display {
+  font-family: var(--lr-font-display);
+}

@@ -1,0 +1,112 @@
+.lr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lr-space-2);
+  font-family: var(--lr-font-ui);
+  font-weight: var(--lr-weight-semibold);
+  line-height: 1;
+  border-radius: var(--lr-radius-lg);
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease, border-color 120ms ease,
+    color 120ms ease, box-shadow 120ms ease, transform 60ms ease;
+}
+
+.lr-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.lr-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--lr-shadow-focus);
+}
+
+.lr-btn:disabled {
+  cursor: not-allowed;
+  background: var(--lr-action-disabled);
+  color: var(--lr-text-disabled);
+  border-color: transparent;
+  transform: none;
+}
+
+/* ---- Sizes (44px min touch target kept on sm via padding) ---- */
+.lr-btn--sm {
+  height: 36px;
+  padding: 0 var(--lr-space-4);
+  font-size: var(--lr-body-md-size);
+}
+.lr-btn--md {
+  height: 46px;
+  padding: 0 var(--lr-space-8);
+  font-size: var(--lr-body-md-size);
+}
+.lr-btn--lg {
+  height: 56px;
+  padding: 0 var(--lr-space-8);
+  font-size: var(--lr-body-lg-size);
+}
+
+.lr-btn--block {
+  width: 100%;
+}
+
+.lr-btn__icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ---- Variant: primary (filled orange) ---- */
+.lr-btn--primary {
+  background: var(--lr-action-primary);
+  color: var(--lr-text-on-brand);
+}
+.lr-btn--primary:hover:not(:disabled) {
+  background: var(--lr-action-primary-hover);
+}
+.lr-btn--primary:active:not(:disabled) {
+  background: var(--lr-orange-700);
+}
+
+/* ---- Variant: secondary (filled green) ---- */
+.lr-btn--secondary {
+  background: var(--lr-action-secondary);
+  color: var(--lr-text-on-brand);
+}
+.lr-btn--secondary:hover:not(:disabled) {
+  background: var(--lr-green-700);
+}
+.lr-btn--secondary:active:not(:disabled) {
+  background: var(--lr-green-800);
+}
+
+/* ---- Variant: tertiary (ghost) ---- */
+.lr-btn--tertiary {
+  background: transparent;
+  color: var(--lr-text-link);
+  border-color: var(--lr-border-default);
+}
+.lr-btn--tertiary:hover:not(:disabled) {
+  background: var(--lr-orange-50);
+  border-color: var(--lr-orange-200);
+}
+.lr-btn--tertiary:active:not(:disabled) {
+  background: var(--lr-orange-100);
+}
+
+/* ---- Loading spinner ---- */
+.lr-btn--loading {
+  cursor: progress;
+}
+.lr-btn__spinner {
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  animation: lr-btn-spin 600ms linear infinite;
+}
+@keyframes lr-btn-spin {
+  to { transform: rotate(360deg); }
+}
